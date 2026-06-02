@@ -1,0 +1,19 @@
+1;Caneca Argila;25;45.00;Utilitarios;5
+1;Prato Estampa Folha;15;65.00;Utilitarios;5
+1;Vaso Terracota Grande;4;180.00;Decorativos;2
+1;Escultura;2;350.00;Esculturas;1
+1;Tigela Ceramica;8;35.00;Utilitarios;3
+1;Xicara Cafe Expresso;40;28.00;Utilitarios;10
+1;Incensario Cascata;12;55.00;Decorativos;4
+1;Azulejo Pintado Mao;6;120.00;Colecoes Especiais;2
+1;Prato Raku Raro;1;450.00;Colecoes Especiais;1
+1;Porta joias Ceramica;6;25.00;Acessorios;5;
+2
+3;Utilitarios
+4
+6;Caneca Rustica Argila;49.90
+5;Vaso Terracota Grande
+6;Xicara Cafe Expresso;32.00
+1;Porta Velas Concha;10;42.00;Decorativos;3
+5;Prato Estampa Folha
+7
